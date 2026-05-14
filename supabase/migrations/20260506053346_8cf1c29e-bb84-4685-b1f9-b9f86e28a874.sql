@@ -1,0 +1,1 @@
+REVOKE EXECUTE ON FUNCTION public.create_booking(uuid, date, int) FROM anon;

@@ -1,0 +1,7 @@
+project_id = "luuovyvlltlioewqdkdc"
+
+[functions.assistant-chat]
+verify_jwt = false
+
+[functions.unit-concierge]
+verify_jwt = false

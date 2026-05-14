@@ -1,0 +1,1 @@
+REVOKE EXECUTE ON FUNCTION public.notify_unit_available() FROM PUBLIC, anon, authenticated;
