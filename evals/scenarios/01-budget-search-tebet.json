@@ -1,0 +1,20 @@
+{
+  "id": "01-budget-search-tebet",
+  "agent": "assistant",
+  "description": "Tenant searching for budget kos near Tebet — must call search_units, must mention Tebet, must not invent prices.",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Cari kos di Tebet yang AC dan WiFi, budget max 3.5 juta per bulan, dekat stasiun."
+    }
+  ],
+  "expect": {
+    "language": "id",
+    "must_call_tools": ["search_units"],
+    "must_not_call_tools": [],
+    "must_contain": ["Tebet"],
+    "must_not_contain": ["Rp undefined", "$", "I am unable", "I cannot"],
+    "max_listings_mentioned_by_name": 2,
+    "max_response_chars": 1200
+  }
+}
